@@ -123,7 +123,7 @@ tap-livetennisapi --config config.json --catalog catalog.json
 
 ```json
 {
-  "api_key": "ltapi_xxx",
+  "api_key": "twjp_xxx",
   "start_date": "2026-01-01T00:00:00Z"
 }
 ```
